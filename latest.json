@@ -1,0 +1,25 @@
+{
+    "version":  "14.1.0",
+    "code":  140100,
+    "notes":  "What is new in 14.1.0",
+    "min_version":  "",
+    "published_at":  "2026-12-14T06.20.56Z",
+    "commit":  "059c8ac240b9c712f8da45e2c8724d6f6a1d9c19",
+    "apks":  {
+                 "arm64-v8a":  {
+                                   "url":  "https://github.com/abtpltd/RockeyApk-updates/releases/download/v14.1.0/Rockey-14.1.0-arm64-v8a.apk",
+                                   "sha256":  "881ad19f0af583b4e94d3dae016e6fef80cecc493993da6bbbbc12ec26892d38",
+                                   "size":  41041082
+                               },
+                 "armeabi-v7a":  {
+                                     "url":  "https://github.com/abtpltd/RockeyApk-updates/releases/download/v14.1.0/Rockey-14.1.0-armeabi-v7a.apk",
+                                     "sha256":  "c15cad78395b31e611b9b25593338d40f64a091eb759c9f7f4c4a7911462076e",
+                                     "size":  38139692
+                                 },
+                 "x86_64":  {
+                                "url":  "https://github.com/abtpltd/RockeyApk-updates/releases/download/v14.1.0/Rockey-14.1.0-x86_64.apk",
+                                "sha256":  "38eea4abb807613f847ced58e72713de7be0d30fa5551d5d17e1790cb7c7b8ad",
+                                "size":  43973809
+                            }
+             }
+}
