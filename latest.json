@@ -1,24 +1,24 @@
 {
-    "version":  "14.1.0",
-    "code":  140100,
-    "notes":  "What is new in 14.1.0",
+    "version":  "14.1.1",
+    "code":  140101,
+    "notes":  "What is new in 14.1.1: Smart phone can does automatically update latest app version",
     "min_version":  "",
-    "published_at":  "2026-12-14T06.20.56Z",
-    "commit":  "059c8ac240b9c712f8da45e2c8724d6f6a1d9c19",
+    "published_at":  "2026-12-14T06.33.35Z",
+    "commit":  "4ea918ffecabe9d396827d63fed77348e9a04dd8",
     "apks":  {
                  "arm64-v8a":  {
-                                   "url":  "https://github.com/abtpltd/RockeyApk-updates/releases/download/v14.1.0/Rockey-14.1.0-arm64-v8a.apk",
-                                   "sha256":  "881ad19f0af583b4e94d3dae016e6fef80cecc493993da6bbbbc12ec26892d38",
-                                   "size":  41041082
+                                   "url":  "https://github.com/abtpltd/RockeyApk-updates/releases/download/v14.1.1/Rockey-14.1.1-arm64-v8a.apk",
+                                   "sha256":  "5121a68f3e67bbe829caaeacb3c919d1cc89181c435e28696fac9cd765683399",
+                                   "size":  41041078
                                },
                  "armeabi-v7a":  {
-                                     "url":  "https://github.com/abtpltd/RockeyApk-updates/releases/download/v14.1.0/Rockey-14.1.0-armeabi-v7a.apk",
-                                     "sha256":  "c15cad78395b31e611b9b25593338d40f64a091eb759c9f7f4c4a7911462076e",
-                                     "size":  38139692
+                                     "url":  "https://github.com/abtpltd/RockeyApk-updates/releases/download/v14.1.1/Rockey-14.1.1-armeabi-v7a.apk",
+                                     "sha256":  "e00c46bf8cb5cecc744178db3827aeee88b79515f288f01ec8cc99aafdf49b1a",
+                                     "size":  38139688
                                  },
                  "x86_64":  {
-                                "url":  "https://github.com/abtpltd/RockeyApk-updates/releases/download/v14.1.0/Rockey-14.1.0-x86_64.apk",
-                                "sha256":  "38eea4abb807613f847ced58e72713de7be0d30fa5551d5d17e1790cb7c7b8ad",
+                                "url":  "https://github.com/abtpltd/RockeyApk-updates/releases/download/v14.1.1/Rockey-14.1.1-x86_64.apk",
+                                "sha256":  "1de418e5205db3f193c30a67346d48556888d3db9360c70a07660a8979cd8a9f",
                                 "size":  43973809
                             }
              }
